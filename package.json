@@ -24,7 +24,10 @@
   },
   "overrides": {
     "lodash": "4.18.1",
-    "css-what": "8.1.0"
+    "css-what": "8.1.0",
+    "css-select": {
+      "domutils": "4.1.2"
+    }
   },
   "repository": {
     "type": "git",
