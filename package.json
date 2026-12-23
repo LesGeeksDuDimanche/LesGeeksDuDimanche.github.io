@@ -12,7 +12,7 @@
     "set-value": "*.*"
   },
   "devDependencies": {
-    "grunt": "*.*",
+    "grunt": "^1.6.3",
     "grunt-contrib-clean": "*.*",
     "grunt-contrib-jshint": "*.*",
     "grunt-contrib-uglify": "*.*",
@@ -21,6 +21,9 @@
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "overrides": {
+    "lodash": "4.18.1"
   },
   "repository": {
     "type": "git",
